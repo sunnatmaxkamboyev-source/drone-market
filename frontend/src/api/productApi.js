@@ -1,8 +1,10 @@
-
 import axios from "axios";
 
+const API_BASE_URL =
+  import.meta.env.VITE_API_URL || "http://localhost:5000/api";
+
 const API = axios.create({
-  baseURL: "http://localhost:5000/api/products",
+  baseURL: `${API_BASE_URL}/products`,
 });
 
 // Admin tokenini avtomatik yuborish
@@ -73,7 +75,7 @@ export const uploadProductImage = async (file) => {
   const token = sessionStorage.getItem("adminToken");
 
   const response = await axios.post(
-    "http://localhost:5000/api/uploads/product-image",
+    `${API_BASE_URL}/uploads/product-image`,
     formData,
     {
       headers: {

@@ -1,4 +1,3 @@
-
 import {
   createContext,
   useContext,
@@ -12,8 +11,11 @@ import axios from "axios";
 const AdminContext = createContext(null);
 
 // Backend API
+const API_BASE_URL =
+  import.meta.env.VITE_API_URL || "http://localhost:5000/api";
+
 const API = axios.create({
-  baseURL: "http://localhost:5000/api",
+  baseURL: API_BASE_URL,
 });
 
 // Har bir so'rovga JWT token qo'shish
