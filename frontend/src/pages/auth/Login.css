@@ -1,0 +1,214 @@
+
+.auth-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 35px;
+  background: #f4f7fb;
+  font-family: Arial, sans-serif;
+}
+
+.auth-container {
+  width: 100%;
+  max-width: 1100px;
+  min-height: 650px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  background: #fff;
+  border-radius: 22px;
+  overflow: hidden;
+  box-shadow: 0 15px 60px rgba(15, 35, 65, 0.08);
+}
+
+.auth-left {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 45px;
+  color: #fff;
+  background:
+    linear-gradient(135deg, rgba(8, 28, 65, 0.96), rgba(15, 77, 145, 0.82)),
+    url("/images/drone-login.jpg") center / cover;
+}
+
+.auth-brand,
+.auth-mobile-brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 17px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.auth-brand-icon {
+  width: 42px;
+  height: 42px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #1677ff;
+  color: #fff;
+  border-radius: 12px;
+  font-size: 23px;
+  font-weight: 800;
+}
+
+.auth-left-content {
+  max-width: 420px;
+}
+
+.auth-eyebrow,
+.auth-form-label {
+  color: #1677ff;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.auth-left h1 {
+  margin: 22px 0;
+  font-size: 43px;
+  line-height: 1.2;
+  font-weight: 800;
+}
+
+.auth-left-content p {
+  color: #d4e1f2;
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+.auth-left-footer {
+  color: #a8c7ee;
+  font-size: 10px;
+  letter-spacing: 2px;
+}
+
+.auth-right {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 55px;
+}
+
+.auth-form-wrapper {
+  width: 100%;
+  max-width: 390px;
+}
+
+.auth-mobile-brand {
+  display: none;
+  margin-bottom: 45px;
+  color: #102a4c;
+}
+
+.auth-form-wrapper h2 {
+  margin: 13px 0;
+  color: #102a4c;
+  font-size: 34px;
+  font-weight: 800;
+}
+
+.auth-description {
+  margin-bottom: 35px;
+  color: #8491a3;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.auth-form .ant-form-item-label label {
+  color: #26364a;
+  font-weight: 600;
+}
+
+.auth-form .ant-input-affix-wrapper,
+.auth-form .ant-input {
+  border-radius: 9px;
+}
+
+.auth-form .ant-input-affix-wrapper {
+  min-height: 47px;
+}
+
+.auth-form .ant-input-prefix {
+  margin-right: 10px;
+  color: #8c9bb0;
+}
+
+.auth-submit-button {
+  height: 49px;
+  margin-top: 8px;
+  border-radius: 9px;
+  font-weight: 700;
+  background: #1677ff;
+}
+
+.auth-switch {
+  margin-top: 28px;
+  color: #7b8797;
+  text-align: center;
+  font-size: 14px;
+}
+
+.auth-switch a {
+  color: #1677ff;
+  font-weight: 700;
+}
+
+.auth-back-home {
+  display: block;
+  margin-top: 25px;
+  color: #7b8797;
+  text-align: center;
+  font-size: 13px;
+}
+
+.auth-back-home:hover {
+  color: #1677ff;
+}
+
+@media (max-width: 850px) {
+  .auth-page {
+    padding: 20px;
+  }
+
+  .auth-container {
+    grid-template-columns: 1fr;
+    min-height: auto;
+  }
+
+  .auth-left {
+    display: none;
+  }
+
+  .auth-right {
+    padding: 45px 25px;
+  }
+
+  .auth-mobile-brand {
+    display: flex;
+  }
+}
+
+@media (max-width: 480px) {
+  .auth-page {
+    padding: 0;
+    background: #fff;
+  }
+
+  .auth-container {
+    border-radius: 0;
+    box-shadow: none;
+  }
+
+  .auth-right {
+    padding: 35px 22px;
+  }
+
+  .auth-form-wrapper h2 {
+    font-size: 29px;
+  }
+}

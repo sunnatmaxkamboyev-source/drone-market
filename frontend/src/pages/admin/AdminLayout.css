@@ -1,0 +1,47 @@
+.admin-layout {
+  min-height: 100vh;
+  display: flex;
+  background: #f4f6fa;
+}
+
+.admin-layout-main {
+  min-width: 0;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.admin-layout-content {
+  flex: 1;
+  padding: 30px 32px;
+  overflow-x: auto;
+}
+
+@media (max-width: 768px) {
+  .admin-sidebar {
+    width: 75px;
+    padding: 22px 10px;
+  }
+
+  .admin-sidebar-brand {
+    justify-content: center;
+    padding: 0 0 25px;
+  }
+
+  .admin-sidebar-brand > div:last-child,
+  .admin-sidebar-label,
+  .admin-sidebar-link span,
+  .admin-sidebar-logout span {
+    display: none;
+  }
+
+  .admin-sidebar-link,
+  .admin-sidebar-logout {
+    justify-content: center;
+    padding: 0;
+  }
+
+  .admin-layout-content {
+    padding: 20px 15px;
+  }
+}

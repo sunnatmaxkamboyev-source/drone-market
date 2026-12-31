@@ -1,0 +1,179 @@
+.admin-dashboard {
+  width: 100%;
+}
+
+.dashboard-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 26px;
+}
+
+.dashboard-heading h1 {
+  font-size: 27px;
+  font-weight: 700;
+  color: #172033;
+  margin: 0 0 7px;
+}
+
+.dashboard-heading p {
+  color: #8992a3;
+  font-size: 14px;
+  margin: 0;
+}
+
+.dashboard-stats {
+  margin-bottom: 20px;
+}
+
+.dashboard-stat-card {
+  height: 100%;
+  border: 1px solid #edf0f5;
+  border-radius: 13px;
+  box-shadow: 0 3px 15px rgba(20, 35, 60, 0.035);
+}
+
+.dashboard-stat-card .ant-card-body {
+  padding: 21px;
+}
+
+.stat-card-top {
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: 12px;
+}
+
+.stat-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 43px;
+  height: 43px;
+  border-radius: 11px;
+  font-size: 21px;
+}
+
+.products-card .stat-icon {
+  background: #e9f2ff;
+  color: #3478e5;
+}
+
+.categories-card .stat-icon {
+  background: #f1eaff;
+  color: #8856d8;
+}
+
+.orders-card .stat-icon {
+  background: #fff2df;
+  color: #e99a28;
+}
+
+.revenue-card .stat-icon {
+  background: #e4f8ed;
+  color: #20a568;
+}
+
+.dashboard-stat-card .ant-statistic-title {
+  color: #8992a3;
+  font-size: 13px;
+  margin-bottom: 9px;
+}
+
+.dashboard-stat-card .ant-statistic-content {
+  color: #172033;
+  font-size: 23px;
+  font-weight: 700;
+}
+
+.stat-description {
+  color: #929aaa;
+  font-size: 12px;
+  margin: 9px 0 0;
+}
+
+.dashboard-status-row {
+  margin-bottom: 20px;
+}
+
+.status-card {
+  border: 1px solid #edf0f5;
+  border-radius: 13px;
+  box-shadow: 0 3px 15px rgba(20, 35, 60, 0.035);
+}
+
+.status-card-content {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.status-icon {
+  font-size: 25px;
+}
+
+.pending-icon {
+  color: #e9a12e;
+}
+
+.processing-icon {
+  color: #3985df;
+}
+
+.delivered-icon {
+  color: #20a568;
+}
+
+.status-card-content p {
+  color: #8992a3;
+  font-size: 13px;
+  margin: 0 0 5px;
+}
+
+.status-card-content h2 {
+  color: #172033;
+  font-size: 24px;
+  margin: 0;
+}
+
+.dashboard-table-card {
+  border: 1px solid #edf0f5;
+  border-radius: 13px;
+  box-shadow: 0 3px 15px rgba(20, 35, 60, 0.035);
+}
+
+.table-heading {
+  margin-bottom: 22px;
+}
+
+.table-heading h2 {
+  color: #172033;
+  font-size: 18px;
+  font-weight: 700;
+  margin: 0 0 6px;
+}
+
+.table-heading p {
+  color: #8992a3;
+  font-size: 13px;
+  margin: 0;
+}
+
+.dashboard-loading {
+  min-height: 350px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  color: #8992a3;
+}
+
+@media (max-width: 768px) {
+  .dashboard-heading h1 {
+    font-size: 23px;
+  }
+
+  .dashboard-stat-card .ant-statistic-content {
+    font-size: 20px;
+  }
+}
